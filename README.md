@@ -2,21 +2,8 @@
 
 This project explores the running and deployment of a machine learning model across different cloud platforms, including Google Colab, Google Cloud Platform (GCP), Amazon Web Services (AWS) SageMaker, AWS EC2, and AWS Comprehend. By leveraging various cloud services, we aim to evaluate their capabilities, performance, and suitability for hosting and deploying machine learning models.
 
-## Team Members
 
-- **Dhairyashil**
-  - Role: Conclusion
     
-- **Kartik**
-  - Role: Comprehend
-    
-- **Saksham**
-  - Role: Introduction and Google Cloud Platform
-    
-- **Pranjal**
-  - Role: EC2
-
-## Overview
 
 The project involves the following steps:
 
